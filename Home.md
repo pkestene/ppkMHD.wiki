@@ -31,7 +31,7 @@ Please note that library [kokkos](https://github.com/kokkos/kokkos) is automatic
 
 # Gallery
 
-## SDM
+## Spectral Difference Methods (SDM)
 
 ### [Sod shocktube](sod_shocktube)
 
